@@ -7,7 +7,7 @@ function getRegexForPitSpot() {
 }
 
 function getPasswordValidator(minLength) {
-  return new RegExp(`^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)\\w{${minLength},}$`);
+  return new RegExp(`^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)[a-zA-Z0-9]{${minLength},}$`);
 }
 
 module.exports = {
