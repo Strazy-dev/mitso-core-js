@@ -36,7 +36,6 @@ function getParallelepipedDiagonal(a, b, c) {
   return Math.hypot(a, b, c);
 }
 
-
 function roundToPowerOfTen(num, pow) {
   const factor = 10 ** pow;
   return Math.round(num / factor) * factor;
