@@ -32,8 +32,9 @@ function parseNumberFromString(value) {
   return Number(value);
 }
 
-function getParallelepipedDiagonal(a, b, c) {
+function getParallelipipedDiagonal(a, b, c) {
   return Math.hypot(a, b, c);
+
 }
 
 function roundToPowerOfTen(num, pow) {
